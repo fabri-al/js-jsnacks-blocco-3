@@ -1,6 +1,6 @@
 const macchine = [
   { macchina: "ferrari", alimentazione: "diesel" },
-  { macchina: "lambrorhini", alimentazione: "metano" },
+  { macchina: "lambrorghini", alimentazione: "metano" },
   { macchina: "fiat", alimentazione: "diesel" },
   { macchina: "jaguar", alimentazione: "gpl" },
   { macchina: "ford", alimentazione: "benzina" },
